@@ -1,0 +1,391 @@
+"","Zone","Management","Patch","Plant","Structure_measurement","m18","m24","m30","m36","m42","First_measure"
+"1","North","AMERB",2,1,"Holdfast",12,20,23,23,30,12
+"2","North","AMERB",2,1,"Stipes",10,27,36,35,22,10
+"3","North","AMERB",2,1,"Total_Lenght",74,160,214,170,165,74
+"4","North","AMERB",2,1,"First_bif",3.833333333,3,NA,4.666666667,4.333333333,3.833333333
+"5","North","AMERB",2,1,"LT_stipes",NA,NA,NA,42,45,42
+"6","North","AMERB",2,1,"Biomass",0.542688566416723,2.38980652225546,3.79510405185227,3.220787482357,5.12177664028562,0.542688566416723
+"7","North","AMERB",2,2,"Holdfast",18,24,29,29,29,18
+"8","North","AMERB",2,2,"Stipes",16,16,23,19,16,16
+"9","North","AMERB",2,2,"Total_Lenght",58,130,160,170,124,58
+"10","North","AMERB",2,2,"First_bif",3.333333333,4.333333333,3.333333333,6,4.666666667,3.333333333
+"11","North","AMERB",2,2,"LT_stipes",NA,NA,30,64,70,30
+"12","North","AMERB",2,2,"Biomass",0.956440337227196,2.87513750257146,4.7098839176912,4.91789472846101,3.92732705265809,0.956440337227196
+"13","North","AMERB",2,3,"Holdfast",18,NA,27,27,27,18
+"14","North","AMERB",2,3,"Stipes",12,NA,20,19,19,12
+"15","North","AMERB",2,3,"Total_Lenght",100,NA,150,177,174,100
+"16","North","AMERB",2,3,"First_bif",5.333333333,NA,4,7.333333333,5.666666667,5.333333333
+"17","North","AMERB",2,3,"LT_stipes",NA,NA,38.33333333,44,53,38.33333333
+"18","North","AMERB",2,3,"Biomass",1.41026977601365,NA,3.94787114507004,4.44227317107862,4.38846789778777,1.41026977601365
+"19","North","AMERB",2,4,"Holdfast",6,NA,27,NA,NA,6
+"20","North","AMERB",2,4,"Stipes",6,NA,20,NA,NA,6
+"21","North","AMERB",2,4,"Total_Lenght",50,NA,150,NA,NA,50
+"22","North","AMERB",2,4,"First_bif",4.166666667,NA,4,NA,NA,4.166666667
+"23","North","AMERB",2,4,"LT_stipes",NA,NA,38.33333333,NA,NA,38.33333333
+"24","North","AMERB",2,4,"Biomass",0.115748559172311,NA,3.94787114507004,NA,NA,0.115748559172311
+"25","North","AMERB",2,5,"Holdfast",16,16,18,19,20,16
+"26","North","AMERB",2,5,"Stipes",4,4,7,7,7,4
+"27","North","AMERB",2,5,"Total_Lenght",114,100,134,134,152,114
+"28","North","AMERB",2,5,"First_bif",3,NA,3.333333333,2.666666667,5.333333333,3
+"29","North","AMERB",2,5,"LT_stipes",NA,NA,57,59,67,57
+"30","North","AMERB",2,5,"Biomass",1.24872440634232,1.13736805022555,1.73744466362561,1.91772324791423,2.30400088321348,1.24872440634232
+"31","North","AMERB",2,6,"Holdfast",8,18,25,26,26,8
+"32","North","AMERB",2,6,"Stipes",4,9,9,10,17,4
+"33","North","AMERB",2,6,"Total_Lenght",68,110,122,134,140,68
+"34","North","AMERB",2,6,"First_bif",3.333333333,3.333333333,3.333333333,4,5,3.333333333
+"35","North","AMERB",2,6,"LT_stipes",NA,NA,41,65,60,41
+"36","North","AMERB",2,6,"Biomass",0.243691866774919,1.50941849437264,2.96051194792219,3.40027716134778,3.5081273587546,0.243691866774919
+"37","North","AMERB",4,9,"Holdfast",10,13,13,NA,NA,10
+"38","North","AMERB",4,9,"Stipes",4,4,6,NA,NA,4
+"39","North","AMERB",4,9,"Total_Lenght",78,115,78,NA,NA,78
+"40","North","AMERB",4,9,"First_bif",2.333333333,4.666666667,3.666666667,NA,NA,2.333333333
+"41","North","AMERB",4,9,"LT_stipes",NA,NA,26.66666667,NA,NA,26.66666667
+"42","North","AMERB",4,9,"Biomass",0.403895544904901,0.860030478588022,0.652112015492703,NA,NA,0.403895544904901
+"43","North","AMERB",4,10,"Holdfast",10,16,21,24,NA,10
+"44","North","AMERB",4,10,"Stipes",6,6,5,6,NA,6
+"45","North","AMERB",4,10,"Total_Lenght",55,110,113,135,NA,55
+"46","North","AMERB",4,10,"First_bif",NA,4,4.666666667,5,NA,4
+"47","North","AMERB",4,10,"LT_stipes",NA,NA,19,30,NA,19
+"48","North","AMERB",4,10,"Biomass",0.314850530031973,1.21733047046622,2.0388277340402,2.95353962687425,NA,0.314850530031973
+"49","North","AMERB",4,11,"Holdfast",10,17,26,26,26,10
+"50","North","AMERB",4,11,"Stipes",4,4,6,8,10,4
+"51","North","AMERB",4,11,"Total_Lenght",62,90,115,125,115,62
+"52","North","AMERB",4,11,"First_bif",3.166666667,4,2.333333333,2.666666667,3.333333333,3.166666667
+"53","North","AMERB",4,11,"LT_stipes",NA,NA,31.33333333,35,52,31.33333333
+"54","North","AMERB",4,11,"Biomass",0.342921071664689,1.17857427780048,3.04912344200638,3.23585803864627,3.04912344200638,0.342921071664689
+"55","North","AMERB",4,12,"Holdfast",5,6,26,NA,NA,5
+"56","North","AMERB",4,12,"Stipes",3,3,6,NA,NA,3
+"57","North","AMERB",4,12,"Total_Lenght",50,67,115,NA,NA,50
+"58","North","AMERB",4,12,"First_bif",2.666666667,2.333333333,NA,NA,NA,2.666666667
+"59","North","AMERB",4,12,"LT_stipes",NA,NA,NA,NA,NA,NA
+"60","North","AMERB",4,12,"Biomass",0.0829728095204649,0.142601592884408,3.04912344200638,NA,NA,0.0829728095204649
+"61","North","AMERB",4,13,"Holdfast",12,20,21,21,25,12
+"62","North","AMERB",4,13,"Stipes",17,17,27,26,20,17
+"63","North","AMERB",4,13,"Total_Lenght",85,150,160,187,166,85
+"64","North","AMERB",4,13,"First_bif",3,4.666666667,6,6,6,3
+"65","North","AMERB",4,13,"LT_stipes",NA,NA,NA,NA,47,47
+"66","North","AMERB",4,13,"Biomass",0.59904042245508,2.28234870059027,2.61248028656397,2.91964141266107,3.68732571480383,0.59904042245508
+"67","North","AMERB",4,14,"Holdfast",8,8,11,11,15,8
+"68","North","AMERB",4,14,"Stipes",2,3,3,3,3,2
+"69","North","AMERB",4,14,"Total_Lenght",28,85,88,85,86,28
+"70","North","AMERB",4,14,"First_bif",2,2.5,NA,NA,NA,2
+"71","North","AMERB",4,14,"LT_stipes",NA,NA,NA,NA,NA,NA
+"72","North","AMERB",4,14,"Biomass",0.129460478821813,0.285709683249768,0.52383573522452,0.511042098930627,0.907880159513237,0.129460478821813
+"73","North","AMERB",2,18,"Holdfast",NA,30,32,30,30,30
+"74","North","AMERB",2,18,"Stipes",NA,4,4,5,6,4
+"75","North","AMERB",2,18,"Total_Lenght",NA,130,152,166,187,130
+"76","North","AMERB",2,18,"First_bif",NA,2.666666667,3,2.666666667,4.333333333,2.666666667
+"77","North","AMERB",2,18,"LT_stipes",NA,NA,43.66666667,48,48,43.66666667
+"78","North","AMERB",2,18,"Biomass",NA,4.32125595479036,5.43491096892083,5.14388558317149,5.59977277138565,4.32125595479036
+"79","North","AMERB",4,15,"Holdfast",NA,NA,NA,NA,12,12
+"80","North","AMERB",4,15,"Stipes",NA,NA,NA,NA,3,3
+"81","North","AMERB",4,15,"Total_Lenght",NA,NA,NA,NA,105,105
+"82","North","AMERB",4,15,"First_bif",NA,NA,NA,NA,6.333333333,6.333333333
+"83","North","AMERB",4,15,"LT_stipes",NA,NA,NA,NA,44,44
+"84","North","AMERB",4,15,"Biomass",NA,NA,NA,NA,0.696427923089517,0.696427923089517
+"85","North","AMERB",4,16,"Holdfast",NA,NA,30,NA,34,30
+"86","North","AMERB",4,16,"Stipes",NA,NA,16,NA,20,16
+"87","North","AMERB",4,16,"Total_Lenght",NA,NA,127,NA,160,127
+"88","North","AMERB",4,16,"First_bif",NA,NA,4,NA,5.333333333,4
+"89","North","AMERB",4,16,"LT_stipes",NA,NA,26.33333333,NA,55,26.33333333
+"90","North","AMERB",4,16,"Biomass",NA,NA,4.24993008009713,NA,6.29719964305825,4.24993008009713
+"91","North","Open Access",2,1,"Holdfast",23,23,23,22,24,23
+"92","North","Open Access",2,1,"Stipes",13,9,16,16,11,13
+"93","North","Open Access",2,1,"Total_Lenght",100,100,154,127,140,100
+"94","North","Open Access",2,1,"First_bif",4.333333333,4.666666667,NA,5,6,4.333333333
+"95","North","Open Access",2,1,"LT_stipes",NA,NA,NA,41,44,41
+"96","North","Open Access",2,1,"Biomass",2.2063921249218,2.2063921249218,3.00164953233419,2.41229803337888,3.0311121805882,2.2063921249218
+"97","North","Open Access",2,2,"Holdfast",15,20,24,24,25,15
+"98","North","Open Access",2,2,"Stipes",13,14,18,15,16,13
+"99","North","Open Access",2,2,"Total_Lenght",76,100,130,135,124,76
+"100","North","Open Access",2,2,"First_bif",6,3,NA,4.333333333,5,6
+"101","North","Open Access",2,2,"LT_stipes",NA,NA,NA,40,47,40
+"102","North","Open Access",2,2,"Biomass",0.831301137925806,1.70943422894722,2.87513750257146,2.95353962687425,2.99502863733328,0.831301137925806
+"103","North","Open Access",3,44,"Holdfast",NA,0.1,0.1,NA,NA,0.1
+"104","North","Open Access",3,44,"Stipes",NA,1,1,NA,NA,1
+"105","North","Open Access",3,44,"Total_Lenght",NA,0.5,1,NA,NA,0.5
+"106","North","Open Access",3,44,"First_bif",NA,NA,NA,NA,NA,NA
+"107","North","Open Access",3,44,"LT_stipes",NA,NA,NA,NA,NA,NA
+"108","North","Open Access",3,44,"Biomass",NA,0.00000246033222142631,0.00000403262673895449,NA,NA,0.00000246033222142631
+"109","North","Open Access",3,48,"Holdfast",NA,0.1,0.1,NA,NA,0.1
+"110","North","Open Access",3,48,"Stipes",NA,1,1,NA,NA,1
+"111","North","Open Access",3,48,"Total_Lenght",NA,3,2,NA,NA,3
+"112","North","Open Access",3,48,"First_bif",NA,NA,NA,NA,NA,NA
+"113","North","Open Access",3,48,"LT_stipes",NA,NA,NA,NA,NA,NA
+"114","North","Open Access",3,48,"Biomass",NA,0.00000882494277773853,0.00000660970834512065,NA,NA,0.00000882494277773853
+"115","North","Open Access",1,49,"Holdfast",NA,NA,11,15,15,11
+"116","North","Open Access",1,49,"Stipes",NA,NA,4,4,7,4
+"117","North","Open Access",1,49,"Total_Lenght",NA,NA,63,100,100,63
+"118","North","Open Access",1,49,"First_bif",NA,NA,2.666666667,NA,4,2.666666667
+"119","North","Open Access",1,49,"LT_stipes",NA,NA,22.33333333,NA,30,22.33333333
+"120","North","Open Access",1,49,"Biomass",NA,NA,0.412789013957678,1.01093306330885,1.01093306330885,0.412789013957678
+"121","North","Open Access",1,50,"Holdfast",NA,NA,12,18,21,12
+"122","North","Open Access",1,50,"Stipes",NA,NA,9,9,15,9
+"123","North","Open Access",1,50,"Total_Lenght",NA,NA,49,77,89,49
+"124","North","Open Access",1,50,"First_bif",NA,NA,2.166666667,3.666666667,3.666666667,2.166666667
+"125","North","Open Access",1,50,"LT_stipes",NA,NA,2.333333333,13,15,2.333333333
+"126","North","Open Access",1,50,"Biomass",NA,NA,0.404503346830614,1.17053717772105,1.71974674005709,0.404503346830614
+"127","North","Open Access",1,51,"Holdfast",NA,NA,2,14,15,2
+"128","North","Open Access",1,51,"Stipes",NA,NA,3,8,8,3
+"129","North","Open Access",1,51,"Total_Lenght",NA,NA,32,87,88,32
+"130","North","Open Access",1,51,"First_bif",NA,NA,1.833333333,2.666666667,2.333333333,1.833333333
+"131","North","Open Access",1,51,"LT_stipes",NA,NA,2.333333333,17,30,2.333333333
+"132","North","Open Access",1,51,"Biomass",NA,NA,0.0113280565981178,0.807043220037672,0.922881508568067,0.0113280565981178
+"133","North","Open Access",1,53,"Holdfast",NA,NA,10,23,NA,10
+"134","North","Open Access",1,53,"Stipes",NA,NA,6,7,NA,6
+"135","North","Open Access",1,53,"Total_Lenght",NA,NA,67,110,NA,67
+"136","North","Open Access",1,53,"First_bif",NA,NA,4.333333333,5,NA,4.333333333
+"137","North","Open Access",1,53,"LT_stipes",NA,NA,9,16,NA,9
+"138","North","Open Access",1,53,"Biomass",NA,NA,0.362414648610167,2.36151205665693,NA,0.362414648610167
+"139","North-Central","AMERB",4,1,"Holdfast",15,16,27,27,32,15
+"140","North-Central","AMERB",4,1,"Stipes",10,12,23,22,21,10
+"141","North-Central","AMERB",4,1,"Total_Lenght",65,80,95,133,146,65
+"142","North-Central","AMERB",4,1,"First_bif",5,4,4,3.666666667,4.333333333,5
+"143","North-Central","AMERB",4,1,"LT_stipes",NA,NA,14,19,43,14
+"144","North-Central","AMERB",4,1,"Biomass",0.743625982066098,0.970101328792955,2.8507114949369,3.62345676003471,5.28109369916924,0.743625982066098
+"145","North-Central","AMERB",4,4,"Holdfast",2,12,NA,NA,NA,2
+"146","North-Central","AMERB",4,4,"Stipes",5,5,NA,NA,NA,5
+"147","North-Central","AMERB",4,4,"Total_Lenght",28,80,NA,NA,NA,28
+"148","North-Central","AMERB",4,4,"First_bif",1.5,4.333333333,NA,NA,NA,1.5
+"149","North-Central","AMERB",4,4,"LT_stipes",NA,NA,NA,NA,NA,NA
+"150","North-Central","AMERB",4,4,"Biomass",0.0102994700754999,0.573702978113777,NA,NA,NA,0.0102994700754999
+"151","North-Central","AMERB",4,5,"Holdfast",6,12,20,22,23,6
+"152","North-Central","AMERB",4,5,"Stipes",6,5,12,9,15,6
+"153","North-Central","AMERB",4,5,"Total_Lenght",43,80,80,100,124,43
+"154","North-Central","AMERB",4,5,"First_bif",3.333333333,4.333333333,3,4.333333333,5.666666667,3.333333333
+"155","North-Central","AMERB",4,5,"LT_stipes",NA,NA,17.33333333,20,41,17.33333333
+"156","North-Central","AMERB",4,5,"Biomass",0.1039493356967,0.573702978113777,1.45803675130227,2.03438311587002,2.57205298379405,0.1039493356967
+"157","North-Central","AMERB",4,6,"Holdfast",10,17,19,27,25,10
+"158","North-Central","AMERB",4,6,"Stipes",9,12,10,13,11,9
+"159","North-Central","AMERB",4,6,"Total_Lenght",58,75,93,100,100,58
+"160","North-Central","AMERB",4,6,"First_bif",3.333333333,6.333333333,3.333333333,5.666666667,5.333333333,3.333333333
+"161","North-Central","AMERB",4,6,"LT_stipes",NA,NA,17,20,38,17
+"162","North-Central","AMERB",4,6,"Biomass",0.326999370662255,1.03493072831908,1.47811999679657,2.95687773963305,2.56923463123206,0.326999370662255
+"163","North-Central","AMERB",4,7,"Holdfast",1,5,10,10,13,1
+"164","North-Central","AMERB",4,7,"Stipes",1,4,11,12,8,1
+"165","North-Central","AMERB",4,7,"Total_Lenght",12,38,62,86,73,12
+"166","North-Central","AMERB",4,7,"First_bif",NA,1,3,5,4.666666667,1
+"167","North-Central","AMERB",4,7,"LT_stipes",NA,NA,13,12,22,13
+"168","North-Central","AMERB",4,7,"Biomass",0.00158794444745636,0.068229434247113,0.342921071664689,0.433009431550885,0.62203064915457,0.00158794444745636
+"169","North-Central","AMERB",1,8,"Holdfast",10,NA,26,26,27,10
+"170","North-Central","AMERB",1,8,"Stipes",17,NA,17,17,19,17
+"171","North-Central","AMERB",1,8,"Total_Lenght",50,NA,88,120,120,50
+"172","North-Central","AMERB",1,8,"First_bif",2.333333333,NA,4.333333333,4.333333333,5,2.333333333
+"173","North-Central","AMERB",1,8,"LT_stipes",NA,NA,13.33333333,23,23,13.33333333
+"174","North-Central","AMERB",1,8,"Biomass",0.294169038024489,NA,2.51958537606202,3.1430494364625,3.36727855418159,0.294169038024489
+"175","North-Central","AMERB",1,9,"Holdfast",5,10,16,19,23,5
+"176","North-Central","AMERB",1,9,"Stipes",2,10,15,17,20,2
+"177","North-Central","AMERB",1,9,"Total_Lenght",28,60,80,96,95,28
+"178","North-Central","AMERB",1,9,"First_bif",1.5,2.333333333,3.333333333,3.666666667,3.666666667,1.5
+"179","North-Central","AMERB",1,9,"LT_stipes",NA,7,7,10,12,7
+"180","North-Central","AMERB",1,9,"Biomass",0.0548816823775722,0.334998326027175,0.970101328792955,1.51195512619067,2.12717195186886,0.0548816823775722
+"181","North-Central","AMERB",1,10,"Holdfast",10,18,NA,NA,NA,10
+"182","North-Central","AMERB",1,10,"Stipes",7,18,NA,NA,NA,7
+"183","North-Central","AMERB",1,10,"Total_Lenght",38,100,NA,NA,NA,38
+"184","North-Central","AMERB",1,10,"First_bif",3.333333333,5,NA,NA,NA,3.333333333
+"185","North-Central","AMERB",1,10,"LT_stipes",NA,NA,NA,NA,NA,NA
+"186","North-Central","AMERB",1,10,"Biomass",0.241898365903567,1.41026977601365,NA,NA,NA,0.241898365903567
+"187","North-Central","AMERB",1,11,"Holdfast",4,NA,22,22,30,4
+"188","North-Central","AMERB",1,11,"Stipes",7,NA,27,26,27,7
+"189","North-Central","AMERB",1,11,"Total_Lenght",37,NA,92,160,100,37
+"190","North-Central","AMERB",1,11,"First_bif",2,NA,3,3.333333333,3.333333333,2
+"191","North-Central","AMERB",1,11,"LT_stipes",NA,NA,13,18,20,13
+"192","North-Central","AMERB",1,11,"Biomass",0.0445414208759263,NA,1.91698312303475,2.84408838710733,3.58412844472098,0.0445414208759263
+"193","North-Central","AMERB",1,14,"Holdfast",NA,20,20,29,30,20
+"194","North-Central","AMERB",1,14,"Stipes",NA,20,18,20,14,20
+"195","North-Central","AMERB",1,14,"Total_Lenght",NA,100,85,97,127,100
+"196","North-Central","AMERB",1,14,"First_bif",NA,NA,2.333333333,5.666666667,8.666666667,2.333333333
+"197","North-Central","AMERB",1,14,"LT_stipes",NA,NA,18.33333333,20,29,18.33333333
+"198","North-Central","AMERB",1,14,"Biomass",NA,1.70943422894722,1.52243056908435,3.29662741946507,4.24993008009713,1.70943422894722
+"199","North-Central","AMERB",1,15,"Holdfast",NA,12,18,20,24,12
+"200","North-Central","AMERB",1,15,"Stipes",NA,6,10,12,9,6
+"201","North-Central","AMERB",1,15,"Total_Lenght",NA,90,95,120,140,90
+"202","North-Central","AMERB",1,15,"First_bif",NA,NA,5.666666667,4.333333333,5.333333333,5.666666667
+"203","North-Central","AMERB",1,15,"LT_stipes",NA,NA,10.33333333,12,17,10.33333333
+"204","North-Central","AMERB",1,15,"Biomass",NA,0.623953228419942,1.35963425459151,1.94669571276634,3.0311121805882,0.623953228419942
+"205","North-Central","Open Access",1,1,"Holdfast",12,16,20,NA,19,12
+"206","North-Central","Open Access",1,1,"Stipes",10,7,7,NA,7,10
+"207","North-Central","Open Access",1,1,"Total_Lenght",80,37,64,NA,80,80
+"208","North-Central","Open Access",1,1,"First_bif",6.666666667,6,3.666666667,NA,8,6.666666667
+"209","North-Central","Open Access",1,1,"LT_stipes",NA,NA,14.66666667,NA,26,14.66666667
+"210","North-Central","Open Access",1,1,"Biomass",0.573702978113777,0.559868967212027,1.24361097499336,NA,1.32767942539398,0.573702978113777
+"211","North-Central","Open Access",1,2,"Holdfast",24,24,32,30,28,24
+"212","North-Central","Open Access",1,2,"Stipes",22,18,22,11,10,22
+"213","North-Central","Open Access",1,2,"Total_Lenght",83,95,150,150,130,83
+"214","North-Central","Open Access",1,2,"First_bif",4.333333333,NA,10,8.666666667,4.666666667,4.333333333
+"215","North-Central","Open Access",1,2,"LT_stipes",NA,NA,33.33333333,25,42,33.33333333
+"216","North-Central","Open Access",1,2,"Biomass",2.08807290168579,2.29906946167196,5.38383560445489,4.7853440395864,3.80977297523157,2.08807290168579
+"217","North-Central","Open Access",1,3,"Holdfast",12,25,24,25,30,12
+"218","North-Central","Open Access",1,3,"Stipes",13,25,22,22,21,13
+"219","North-Central","Open Access",1,3,"Total_Lenght",80,160,125,136,120,80
+"220","North-Central","Open Access",1,3,"First_bif",8.333333333,NA,4.333333333,5.333333333,3,8.333333333
+"221","North-Central","Open Access",1,3,"LT_stipes",NA,10,19.33333333,27,NA,10
+"222","North-Central","Open Access",1,3,"Biomass",0.573702978113777,3.59181627169382,2.79586449195417,3.19888931551872,4.08158872637016,0.573702978113777
+"223","North-Central","Open Access",1,4,"Holdfast",22,NA,24,26,30,22
+"224","North-Central","Open Access",1,4,"Stipes",23,NA,12,13,12,23
+"225","North-Central","Open Access",1,4,"Total_Lenght",90,NA,90,120,133,90
+"226","North-Central","Open Access",1,4,"First_bif",4.666666667,NA,3,8.666666667,8.333333333,4.666666667
+"227","North-Central","Open Access",1,4,"LT_stipes",33,NA,26.66666667,25,22,33
+"228","North-Central","Open Access",1,4,"Biomass",1.88718184433466,NA,2.21214301452932,3.1430494364625,4.39211072807786,1.88718184433466
+"229","North-Central","Open Access",3,7,"Holdfast",2,6,12,21,21,2
+"230","North-Central","Open Access",3,7,"Stipes",2,7,10,9,12,2
+"231","North-Central","Open Access",3,7,"Total_Lenght",30,72,100,130,120,30
+"232","North-Central","Open Access",3,7,"First_bif",1,2.333333333,8.666666667,7,6.666666667,1
+"233","North-Central","Open Access",3,7,"LT_stipes",NA,NA,37,28,32,37
+"234","North-Central","Open Access",3,7,"Biomass",0.0108186897207586,0.150109074343403,0.672621939852142,2.25304103494762,2.12808197072827,0.0108186897207586
+"235","North-Central","Open Access",3,8,"Holdfast",3,5,NA,NA,NA,3
+"236","North-Central","Open Access",3,8,"Stipes",2,3,NA,NA,NA,2
+"237","North-Central","Open Access",3,8,"Total_Lenght",13,58,NA,NA,NA,13
+"238","North-Central","Open Access",3,8,"First_bif",0.4,2,NA,NA,NA,0.4
+"239","North-Central","Open Access",3,8,"LT_stipes",NA,NA,NA,NA,NA,NA
+"240","North-Central","Open Access",3,8,"Biomass",0.0124970753404947,0.092232876299553,NA,NA,NA,0.0124970753404947
+"241","North-Central","Open Access",3,13,"Holdfast",1,7,10,NA,NA,1
+"242","North-Central","Open Access",3,13,"Stipes",3,1,7,NA,NA,3
+"243","North-Central","Open Access",3,13,"Total_Lenght",20,52,58,NA,NA,20
+"244","North-Central","Open Access",3,13,"First_bif",1.666666667,NA,5.333333333,NA,NA,1.666666667
+"245","North-Central","Open Access",3,13,"LT_stipes",NA,NA,4,NA,NA,4
+"246","North-Central","Open Access",3,13,"Biomass",0.00228551407169876,0.157724286683308,0.326999370662255,NA,NA,0.00228551407169876
+"247","North-Central","Open Access",3,14,"Holdfast",1,7,NA,NA,NA,1
+"248","North-Central","Open Access",3,14,"Stipes",1,1,NA,NA,NA,1
+"249","North-Central","Open Access",3,14,"Total_Lenght",20,52,NA,NA,NA,20
+"250","North-Central","Open Access",3,14,"First_bif",2.75,NA,NA,NA,NA,2.75
+"251","North-Central","Open Access",3,14,"LT_stipes",NA,NA,NA,NA,NA,NA
+"252","North-Central","Open Access",3,14,"Biomass",0.00228551407169876,0.157724286683308,NA,NA,NA,0.00228551407169876
+"253","North-Central","Open Access",3,15,"Holdfast",NA,4,10,20,18,4
+"254","North-Central","Open Access",3,15,"Stipes",NA,4,8,16,19,4
+"255","North-Central","Open Access",3,15,"Total_Lenght",NA,53,65,144,55,53
+"256","North-Central","Open Access",3,15,"First_bif",NA,NA,3,5.333333333,64.5,3
+"257","North-Central","Open Access",3,15,"LT_stipes",NA,NA,6.666666667,16,25,6.666666667
+"258","North-Central","Open Access",3,15,"Biomass",NA,0.0575471915768285,0.354669127204574,2.21688798195925,0.920906197801138,0.0575471915768285
+"259","North-Central","Open Access",3,16,"Holdfast",NA,4,12,12,18,4
+"260","North-Central","Open Access",3,16,"Stipes",NA,2,4,4,5,2
+"261","North-Central","Open Access",3,16,"Total_Lenght",NA,44,50,50,100,44
+"262","North-Central","Open Access",3,16,"First_bif",NA,NA,3,3,3.666666667,3
+"263","North-Central","Open Access",3,16,"LT_stipes",NA,NA,8,12,10,8
+"264","North-Central","Open Access",3,16,"Biomass",NA,0.0503973809884223,0.410371090255068,0.410371090255068,1.41026977601365,0.0503973809884223
+"265","North-Central","Open Access",3,18,"Holdfast",NA,NA,11,14,15,11
+"266","North-Central","Open Access",3,18,"Stipes",NA,NA,7,10,12,7
+"267","North-Central","Open Access",3,18,"Total_Lenght",NA,NA,78,135,135,78
+"268","North-Central","Open Access",3,18,"First_bif",NA,NA,2.666666667,4,3.333333333,2.666666667
+"269","North-Central","Open Access",3,18,"LT_stipes",NA,NA,9.333333333,21,28,9.333333333
+"270","North-Central","Open Access",3,18,"Biomass",NA,NA,0.480672647836059,1.10388063542641,1.25208268320088,0.480672647836059
+"271","Central","Open Access",3,1,"Holdfast",3,3,NA,NA,NA,3
+"272","Central","Open Access",3,1,"Stipes",2,1,NA,NA,NA,2
+"273","Central","Open Access",3,1,"Total_Lenght",40,40,NA,NA,NA,40
+"274","Central","Open Access",3,1,"First_bif",NA,2,NA,NA,NA,2
+"275","Central","Open Access",3,1,"LT_stipes",NA,NA,NA,NA,NA,NA
+"276","Central","Open Access",3,1,"Biomass",0.0278464927859051,0.0278464927859051,NA,NA,NA,0.0278464927859051
+"277","Central","Open Access",3,2,"Holdfast",3,3,NA,NA,NA,3
+"278","Central","Open Access",3,2,"Stipes",1,3,NA,NA,NA,1
+"279","Central","Open Access",3,2,"Total_Lenght",25,26,NA,NA,NA,25
+"280","Central","Open Access",3,2,"First_bif",NA,0,NA,NA,NA,0
+"281","Central","Open Access",3,2,"LT_stipes",NA,NA,NA,NA,NA,NA
+"282","Central","Open Access",3,2,"Biomass",0.0199186618167868,0.0204834289198521,NA,NA,NA,0.0199186618167868
+"283","Central","Open Access",3,15,"Holdfast",NA,NA,6,6,NA,6
+"284","Central","Open Access",3,15,"Stipes",NA,NA,7,10,NA,7
+"285","Central","Open Access",3,15,"Total_Lenght",NA,NA,40,60,NA,40
+"286","Central","Open Access",3,15,"First_bif",NA,NA,NA,1.333333333,NA,1.333333333
+"287","Central","Open Access",3,15,"LT_stipes",NA,NA,NA,4,NA,4
+"288","Central","Open Access",3,15,"Biomass",NA,NA,0.0987260289548849,0.131813918361978,NA,0.0987260289548849
+"289","Central","Open Access",3,16,"Holdfast",NA,NA,6,8,19,6
+"290","Central","Open Access",3,16,"Stipes",NA,NA,3,9,23,3
+"291","Central","Open Access",3,16,"Total_Lenght",NA,NA,44,67,90,44
+"292","Central","Open Access",3,16,"First_bif",NA,NA,1.5,2,NA,1.5
+"293","Central","Open Access",3,16,"LT_stipes",NA,NA,NA,9,NA,9
+"294","Central","Open Access",3,16,"Biomass",NA,NA,0.105666941541991,0.24113173544956,1.44396995550721,0.105666941541991
+"295","Central","Open Access",3,17,"Holdfast",NA,NA,6,6,15,6
+"296","Central","Open Access",3,17,"Stipes",NA,NA,4,7,13,4
+"297","Central","Open Access",3,17,"Total_Lenght",NA,NA,40,54,73,40
+"298","Central","Open Access",3,17,"First_bif",NA,NA,0.5,1,NA,0.5
+"299","Central","Open Access",3,17,"LT_stipes",NA,NA,NA,30,9,30
+"300","Central","Open Access",3,17,"Biomass",NA,NA,0.0987260289548849,0.122276296742147,0.80777389486546,0.0987260289548849
+"301","Central","Open Access",3,18,"Holdfast",NA,NA,NA,8,11,8
+"302","Central","Open Access",3,18,"Stipes",NA,NA,NA,3,13,3
+"303","Central","Open Access",3,18,"Total_Lenght",NA,NA,NA,53,63,53
+"304","Central","Open Access",3,18,"First_bif",NA,NA,NA,2,NA,2
+"305","Central","Open Access",3,18,"LT_stipes",NA,NA,NA,5,6,5
+"306","Central","Open Access",3,18,"Biomass",NA,NA,NA,0.204025898182841,0.412789013957678,0.204025898182841
+"307","Central","Open Access",1,11,"Holdfast",NA,NA,2,7,11,2
+"308","Central","Open Access",1,11,"Stipes",NA,NA,5,8,20,5
+"309","Central","Open Access",1,11,"Total_Lenght",NA,NA,20,52,95,20
+"310","Central","Open Access",1,11,"First_bif",NA,NA,NA,1.666666667,1.666666667,1.666666667
+"311","Central","Open Access",1,11,"LT_stipes",NA,NA,NA,4,5,4
+"312","Central","Open Access",1,11,"Biomass",NA,NA,0.00810298554127216,0.157724286683308,0.553211854157403,0.00810298554127216
+"313","Central","Open Access",1,12,"Holdfast",NA,NA,2,2,10,2
+"314","Central","Open Access",1,12,"Stipes",NA,NA,6,2,16,6
+"315","Central","Open Access",1,12,"Total_Lenght",NA,NA,28,37,72,28
+"316","Central","Open Access",1,12,"First_bif",NA,NA,NA,1,1,1
+"317","Central","Open Access",1,12,"LT_stipes",NA,NA,NA,4,2,4
+"318","Central","Open Access",1,12,"Biomass",NA,NA,0.0102994700754999,0.0125632760501513,0.381494528433911,0.0102994700754999
+"319","Central","Open Access",1,13,"Holdfast",NA,NA,2,5,9,2
+"320","Central","Open Access",1,13,"Stipes",NA,NA,2,8,17,2
+"321","Central","Open Access",1,13,"Total_Lenght",NA,NA,37,30,70,37
+"322","Central","Open Access",1,13,"First_bif",NA,NA,NA,1,1,1
+"323","Central","Open Access",1,13,"LT_stipes",NA,NA,NA,NA,2,2
+"324","Central","Open Access",1,13,"Biomass",NA,NA,0.0125632760501513,0.0576483924555082,0.308472589434132,0.0125632760501513
+"325","Central","Open Access",1,14,"Holdfast",NA,NA,2,6,10,2
+"326","Central","Open Access",1,14,"Stipes",NA,NA,4,8,19,4
+"327","Central","Open Access",1,14,"Total_Lenght",NA,NA,22,40,67,22
+"328","Central","Open Access",1,14,"First_bif",NA,NA,NA,1,1.333333333,1
+"329","Central","Open Access",1,14,"LT_stipes",NA,NA,NA,1,7,1
+"330","Central","Open Access",1,14,"Biomass",NA,NA,0.00867266422613304,0.0987260289548849,0.362414648610167,0.00867266422613304
+"331","Central","Open Access",1,19,"Holdfast",NA,NA,NA,6,11,6
+"332","Central","Open Access",1,19,"Stipes",NA,NA,NA,3,11,3
+"333","Central","Open Access",1,19,"Total_Lenght",NA,NA,NA,49,90,49
+"334","Central","Open Access",1,19,"First_bif",NA,NA,NA,NA,NA,NA
+"335","Central","Open Access",1,19,"LT_stipes",NA,NA,NA,3,6,3
+"336","Central","Open Access",1,19,"Biomass",NA,NA,NA,0.114093513621828,0.532295243415195,0.114093513621828
+"337","Central","AMERB",3,1,"Holdfast",0.2,2.5,6,8,5,0.2
+"338","Central","AMERB",3,1,"Stipes",1,2,3,4,4,1
+"339","Central","AMERB",3,1,"Total_Lenght",13,21,50,48,60,13
+"340","Central","AMERB",3,1,"First_bif",NA,NA,NA,2.333333333,2,2.333333333
+"341","Central","AMERB",3,1,"LT_stipes",NA,NA,NA,4,5,4
+"342","Central","AMERB",3,1,"Biomass",0.0000889902350741494,0.0126096078919964,0.115748559172311,0.190111041255167,0.094489047799835,0.0000889902350741494
+"343","Central","AMERB",3,2,"Holdfast",0.2,1.5,3,6,9,0.2
+"344","Central","AMERB",3,2,"Stipes",1,2,2,3,7,1
+"345","Central","AMERB",3,2,"Total_Lenght",13,18,40,47,65,13
+"346","Central","AMERB",3,2,"First_bif",NA,NA,NA,2,3,2
+"347","Central","AMERB",3,2,"LT_stipes",NA,NA,NA,6,10,6
+"348","Central","AMERB",3,2,"Biomass",0.0000889902350741494,0.00444524882452453,0.0278464927859051,0.110753978098884,0.292599236701722,0.0000889902350741494
+"349","Central","AMERB",3,3,"Holdfast",0.2,1,3,6,NA,0.2
+"350","Central","AMERB",3,3,"Stipes",1,1,2,3,NA,1
+"351","Central","AMERB",3,3,"Total_Lenght",13,6,22,47,NA,13
+"352","Central","AMERB",3,3,"First_bif",NA,NA,NA,NA,NA,NA
+"353","Central","AMERB",3,3,"LT_stipes",NA,1,NA,NA,NA,1
+"354","Central","AMERB",3,3,"Biomass",0.0000889902350741494,0.000968815400684663,0.0181837604618114,0.110753978098884,NA,0.0000889902350741494
+"355","Central","AMERB",3,29,"Holdfast",NA,9,14,14,NA,9
+"356","Central","AMERB",3,29,"Stipes",NA,7,9,9,NA,7
+"357","Central","AMERB",3,29,"Total_Lenght",NA,63,100,100,NA,63
+"358","Central","AMERB",3,29,"First_bif",NA,2.333333333,2.666666667,2.333333333,NA,2.333333333
+"359","Central","AMERB",3,29,"LT_stipes",NA,NA,7.666666667,14,NA,7.666666667
+"360","Central","AMERB",3,29,"Biomass",NA,0.286152527374882,0.891274551810009,0.891274551810009,NA,0.286152527374882
+"361","Central","AMERB",3,30,"Holdfast",NA,NA,NA,14,18,14
+"362","Central","AMERB",3,30,"Stipes",NA,NA,NA,11,19,11
+"363","Central","AMERB",3,30,"Total_Lenght",NA,NA,NA,97,120,97
+"364","Central","AMERB",3,30,"First_bif",NA,NA,NA,4.333333333,NA,4.333333333
+"365","Central","AMERB",3,30,"LT_stipes",NA,NA,NA,12,24,12
+"366","Central","AMERB",3,30,"Biomass",NA,NA,NA,0.872130582327953,1.60600863158129,0.872130582327953
+"367","Central","AMERB",4,19,"Holdfast",10,12,15,15,16,10
+"368","Central","AMERB",4,19,"Stipes",7,7,10,10,14,7
+"369","Central","AMERB",4,19,"Total_Lenght",90,90,95,100,115,90
+"370","Central","AMERB",4,19,"First_bif",NA,2,3.333333333,3,3.666666667,2
+"371","Central","AMERB",4,19,"LT_stipes",NA,NA,26.33333333,27,44,26.33333333
+"372","Central","AMERB",4,19,"Biomass",0.447272542669816,0.623953228419942,0.974635665708636,1.01093306330885,1.25652315411515,0.447272542669816
+"373","Central","AMERB",4,23,"Holdfast",NA,16,20,21,23,16
+"374","Central","AMERB",4,23,"Stipes",NA,10,13,14,12,10
+"375","Central","AMERB",4,23,"Total_Lenght",NA,70,100,120,140,70
+"376","Central","AMERB",4,23,"First_bif",NA,2,3.666666667,4,3.333333333,2
+"377","Central","AMERB",4,23,"LT_stipes",NA,NA,24,18,39,24
+"378","Central","AMERB",4,23,"Biomass",NA,0.88201621518786,1.70943422894722,2.12808197072827,2.80448108289268,0.88201621518786
+"379","Central","AMERB",4,24,"Holdfast",NA,14,13,NA,NA,14
+"380","Central","AMERB",4,24,"Stipes",NA,5,8,NA,NA,5
+"381","Central","AMERB",4,24,"Total_Lenght",NA,56,62,NA,NA,56
+"382","Central","AMERB",4,24,"First_bif",NA,3,5,NA,NA,3
+"383","Central","AMERB",4,24,"LT_stipes",NA,NA,24.33333333,NA,NA,24.33333333
+"384","Central","AMERB",4,24,"Biomass",NA,0.58952622125668,0.553665307823167,NA,NA,0.58952622125668
+"385","Central","AMERB",4,25,"Holdfast",NA,10,15,16,13,10
+"386","Central","AMERB",4,25,"Stipes",NA,6,11,8,7,6
+"387","Central","AMERB",4,25,"Total_Lenght",NA,51,86,79,70,51
+"388","Central","AMERB",4,25,"First_bif",NA,1,3.666666667,4,3.666666667,1
+"389","Central","AMERB",4,25,"LT_stipes",NA,NA,12.33333333,13,37,12.33333333
+"390","Central","AMERB",4,25,"Biomass",NA,0.298351164086585,0.907880159513237,0.961441319756646,0.603698248763742,0.298351164086585
